@@ -33,3 +33,9 @@ Return the estimated power in watts.
 A complete implementation of estimate_input_power.
 A brief note explaining the floating-point data types and power calculation.
 Test evidence for all five cases.
+
+## User Guide
+
+1. "make" - Compiles the program
+2. "make run" - Runs the program
+3. "make test" - Runs test cases in gtest
