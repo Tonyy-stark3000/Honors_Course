@@ -9,5 +9,3 @@ https://kapexlab.github.io/C-Programming/
 
 ## Mini Project Guidelines
 https://kapexlab.github.io/programming-fundamentals-and-software-engineering/MINI_PROJECT_GUIDELINES.html
-
-some new changes

@@ -21,12 +21,13 @@ Multiply the values without converting them to integers.
 Return the estimated power in watts.
 
 ## Test Cases
-Test Case ID	Input: voltageV, currentA, powerFactor	Expected Output: watts
-TC01	400.0, 10.0, 0.8	3200.00
-TC02	230.0, 5.5, 1.0	1265.00
-TC03	480.0, 12.5, 0.92	5520.00
-TC04	0.0, 8.0, 0.9	0.00
-TC05	24.0, 2.25, 0.75	40.50
+| Test Case ID | Input: voltageV, currentA, powerFactor | Expected Output: watts |
+| ------------ | -------------------------------------- | ---------------------- |
+| TC01 | 400.0, 10.0, 0.8  | 3200.00 |
+| TC02 | 230.0, 5.5, 1.0   | 1265.00 |
+| TC03 | 480.0, 12.5, 0.92 | 5520.00 |
+| TC04 | 0.0, 8.0, 0.9     | 0.00    |
+| TC05 | 24.0, 2.25, 0.75  | 40.50   |
 
 ## Expected Deliverables
 A complete implementation of estimate_input_power.
