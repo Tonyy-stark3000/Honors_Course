@@ -1,6 +1,8 @@
 .vscode/
-New Questions/01 - Variables/Q1 - Motor Power Input Estimate/motor_power
-New Questions/01 - Variables/Q1 - Motor Power Input Estimate/motor_test
+
+New Questions/01 - Variables/Q1/motor_test
+New Questions/01 - Variables/Q1/motor_power
+
 New Questions/01 - Variables/Q2/stock_test
 New Questions/01 - Variables/Q2/stock_app
 New Questions/01 - Variables/Q2/module.o
