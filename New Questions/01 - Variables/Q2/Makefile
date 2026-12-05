@@ -16,4 +16,4 @@ test: stock_test
 clean:
 	rm -f stock_app module.o stock_test
 
-.PHONY: stock_app run stock_test clean
+.PHONY: run test clean

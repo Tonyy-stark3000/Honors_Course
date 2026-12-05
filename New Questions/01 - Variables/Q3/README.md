@@ -1,4 +1,4 @@
-# 03 - Variables and Data Types - Difficult
+# 03 - Equipment loan EMI - Difficult
 
 ## Question Details
 Concept: Variables and Data Types
@@ -13,12 +13,12 @@ A finance engine computes a loan EMI for a manufacturing equipment purchase usin
 Function Name: calculate_loan_emi
 Function Signature: void calculate_loan_emi(double principal, double annualRate, int years, double *emi, double *totalAmount, double *interestAmount);
 Parameters:
-double principal: loan principal amount
-double annualRate: annual interest rate in percent
-int years: loan duration in years
-double *emi: pointer to EMI output
-double *totalAmount: pointer to total payable amount
-double *interestAmount: pointer to total interest amount
+    double principal: loan principal amount
+    double annualRate: annual interest rate in percent
+    int years: loan duration in years
+    double *emi: pointer to EMI output
+    double *totalAmount: pointer to total payable amount
+    double *interestAmount: pointer to total interest amount
 Return Type: void
 The annual rate is a percentage and the payment term is in whole years. Convert to monthly rate and payment count before applying the standard EMI formula.
 Principal must be positive, annual rate non-negative, years positive, and all output pointers non-null.
@@ -44,3 +44,7 @@ A short explanation of monthly rate conversion and the zero-rate case.
 Test evidence for all five equipment-financing cases.
 
 ## User Guide
+1. "make" - Compiles the program
+2. "make run" - Runs the program
+3. "make test" - Runs test cases in gtest
+4. "clean" - Removes compilation files
