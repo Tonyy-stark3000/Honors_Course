@@ -39,3 +39,4 @@ Test evidence for all five cases.
 1. "make" - Compiles the program
 2. "make run" - Runs the program
 3. "make test" - Runs test cases in gtest
+4. "clean" - Removes compilation files
