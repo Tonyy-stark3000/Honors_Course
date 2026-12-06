@@ -11,7 +11,7 @@
 A production machine exposes one packed register. The controller must decide whether the machine is healthy, then identify the most important active fault among several possible conditions.
 
 ## Function Details
-- Define priority bits: E_STOP, OVER_TEMP, LOW_PRESSURE, DRIVE_FAIL, ENCODER_FAIL, OVERLOAD, MOTOR_STALL.
+- Define priority bits: ``` E_STOP, OVER_TEMP, LOW_PRESSURE, DRIVE_FAIL, ENCODER_FAIL, OVERLOAD, MOTOR_STALL ```.
 - Function Name: decode_fault_register
 - Function Signature: ``` int decode_fault_register(unsigned int faultWord, int *faultPresent, int *priorityCode); ```
 - Priority order is fixed as: emergency stop, over-temperature, low pressure, drive fail, encoder fail, overload, motor stall.
