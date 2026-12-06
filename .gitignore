@@ -1,5 +1,6 @@
 .vscode/
 
+# 01
 New Questions/01 - Variables/Q1/motor_test
 New Questions/01 - Variables/Q1/motor_power
 
@@ -10,3 +11,8 @@ New Questions/01 - Variables/Q2/module.o
 New Questions/01 - Variables/Q3/emi_app
 New Questions/01 - Variables/Q3/loan_test
 New Questions/01 - Variables/Q3/module.o
+
+# 02
+New Questions/02 - Operators/Q6/Index_Test
+New Questions/02 - Operators/Q6/Readiness_Index
+New Questions/02 - Operators/Q6/module.o

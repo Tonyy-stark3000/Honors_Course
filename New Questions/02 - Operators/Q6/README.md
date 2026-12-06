@@ -37,3 +37,7 @@ A short explanation of the weighted expression and action thresholds.
 Test evidence for all six cases.
 
 ## User Guide
+1. "make" - Compiles the program
+2. "make run" - Runs the program
+3. "make test" - Runs test cases in gtest
+4. "clean" - Removes compilation files
