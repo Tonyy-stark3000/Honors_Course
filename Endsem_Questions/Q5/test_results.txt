@@ -1,0 +1,41 @@
+
+========== TRIP ANALYSIS UNIT TESTS ==========
+
+[PASS] TC-01: Valid trip
+[PASS] TC-02: Invalid trip ID
+[PASS] TC-03: Zero distance
+[PASS] TC-04: Negative fuel
+[PASS] TC-05: Zero duration
+[PASS] TC-06: Null pointer
+[PASS] TC-07: Normal fuel efficiency
+[PASS] TC-08: Invalid trip efficiency
+[PASS] TC-09: Normal average speed
+[PASS] TC-10: Invalid trip speed
+[PASS] TC-11: POOR classification
+[PASS] TC-12: AVERAGE classification
+[PASS] TC-13: GOOD classification
+[PASS] TC-14: Exactly 10 km/l
+[PASS] TC-15: Exactly 15 km/l
+[PASS] TC-16: Multiple inefficient trips
+[PASS] TC-17: No matching trips
+[PASS] TC-18: Threshold equals efficiency
+[PASS] TC-19: Invalid record in array
+[PASS] TC-20: Multiple valid trips
+[PASS] TC-21: Single trip
+[PASS] TC-22: Null output pointer
+[PASS] TC-23: Invalid trip in array
+[PASS] TC-24: Outputs unchanged on failure
+[PASS] TC-25: Null trip array
+[PASS] TC-26: Zero and negative size
+[PASS] TC-27: Invalid threshold
+[PASS] TC-28: Null result array
+[PASS] TC-29: Null fleet array
+[PASS] TC-30: Zero-size fleet
+[PASS] TC-31: Zero maximum speed
+[PASS] TC-32: Infinite input value
+
+==============================================
+Total tests : 32
+Passed      : 32
+Failed      : 0
+==============================================
